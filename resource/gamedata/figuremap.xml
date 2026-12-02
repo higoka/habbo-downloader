@@ -5296,7 +5296,7 @@
     <part id="5491" type="wa"/>
     <part id="5492" type="wa"/>
   </lib>
-  <lib id="misc_U_survivalsword" revision="75822">
+  <lib id="misc_U_survivalsword" revision="76274">
     <part id="7689" type="mc"/>
     <part id="7689" type="mcl"/>
     <part id="7689" type="mcr"/>
@@ -13962,6 +13962,58 @@
     <part id="7824" type="lc"/>
     <part id="7824" type="rc"/>
     <part id="7825" type="cc"/>
+  </lib>
+  <lib id="acc_chest_U_woodnecklace" revision="76258">
+    <part id="7821" type="ca"/>
+    <part id="7822" type="ca"/>
+    <part id="7823" type="ca"/>
+  </lib>
+  <lib id="shirt_F_designerfrock" revision="76263">
+    <part id="7815" type="ch"/>
+    <part id="7815" type="ls"/>
+    <part id="7815" type="rs"/>
+    <part id="7816" type="ch"/>
+    <part id="7817" type="ch"/>
+  </lib>
+  <lib id="shirt_M_designerfrock" revision="76265">
+    <part id="7818" type="ch"/>
+    <part id="7818" type="ls"/>
+    <part id="7818" type="rs"/>
+    <part id="7819" type="ch"/>
+    <part id="7820" type="ch"/>
+  </lib>
+  <lib id="misc_U_patternumbrella" revision="76277">
+    <part id="7832" type="mc"/>
+    <part id="7832" type="mcl"/>
+    <part id="7832" type="mcr"/>
+    <part id="7832" type="mco"/>
+    <part id="7832" type="mcu"/>
+    <part id="7833" type="mc"/>
+    <part id="7834" type="mc"/>
+  </lib>
+  <lib id="jacket_M_knittednordichoodie" revision="76279">
+    <part id="7835" type="cc"/>
+    <part id="7835" type="lc"/>
+    <part id="7835" type="rc"/>
+    <part id="7836" type="cc"/>
+  </lib>
+  <lib id="pet_U_boxkitty" revision="76276">
+    <part id="7808" type="pt"/>
+    <part id="7808" type="ptl"/>
+    <part id="7808" type="ptr"/>
+  </lib>
+  <lib id="acc_head_U_woodearrings" revision="76277">
+    <part id="7809" type="he"/>
+    <part id="7810" type="he"/>
+  </lib>
+  <lib id="jacket_F_knittednordichoodie" revision="76279">
+    <part id="7837" type="cc"/>
+    <part id="7837" type="lc"/>
+    <part id="7837" type="rc"/>
+    <part id="7838" type="cc"/>
+  </lib>
+  <lib id="hat_U_boxhead" revision="76276">
+    <part id="7811" type="ha"/>
   </lib>
   <lib id="hh_human_acc_waist" revision="50491">
     <part id="1" type="wa"/>
