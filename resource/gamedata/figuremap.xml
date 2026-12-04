@@ -14015,6 +14015,23 @@
   <lib id="hat_U_boxhead" revision="76276">
     <part id="7811" type="ha"/>
   </lib>
+  <lib id="hair_U_nftnordicbun" revision="76286">
+    <part id="7842" type="hr"/>
+    <part id="7842" type="hrb"/>
+    <part id="7843" type="hr"/>
+    <part id="7844" type="hr"/>
+  </lib>
+  <lib id="hat_U_knitearflapcap" revision="76282">
+    <part id="7839" type="ha"/>
+    <part id="7840" type="ha"/>
+    <part id="7841" type="ha"/>
+  </lib>
+  <lib id="acc_eye_U_nftgeometricglasses" revision="76290">
+    <part id="7845" type="ea"/>
+  </lib>
+  <lib id="hat_U_nftsaunahat" revision="76290">
+    <part id="7846" type="ha"/>
+  </lib>
   <lib id="hh_human_acc_waist" revision="50491">
     <part id="1" type="wa"/>
     <part id="2" type="wa"/>
