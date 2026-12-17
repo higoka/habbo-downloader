@@ -14029,7 +14029,7 @@
   <lib id="acc_eye_U_nftgeometricglasses" revision="76290">
     <part id="7845" type="ea"/>
   </lib>
-  <lib id="hat_U_nftsaunahat" revision="76290">
+  <lib id="hat_U_saunahat" revision="76330">
     <part id="7846" type="ha"/>
   </lib>
   <lib id="hh_human_acc_waist" revision="50491">
@@ -14071,7 +14071,7 @@
     <part id="10" type="ey"/>
     <part id="11" type="ey"/>
   </lib>
-  <lib id="hh_human_item" revision="76072">
+  <lib id="hh_human_item" revision="76341">
     <part id="0" type="li"/>
     <part id="1" type="ri"/>
     <part id="2" type="ri"/>
@@ -14360,6 +14360,7 @@
     <part id="313" type="ri"/>
     <part id="314" type="ri"/>
     <part id="315" type="ri"/>
+    <part id="316" type="ri"/>
     <part id="317" type="ri"/>
     <part id="667" type="ri"/>
   </lib>

@@ -3349,10 +3349,10 @@ xmas2012.calendar.startdate=2012-12-02 00:00
 zendesk.url=https://help.habbo.com/home
 zoom.enabled=1
 
-flash.client.url=https://images.habbo.com/gordon/flash-assets-PRODUCTION-202612042351-895015544/
+flash.client.url=https://images.habbo.com/gordon/flash-assets-PRODUCTION-202612171713-18176249/
 new.user.flow.roomTypes=10,11,12
-external.texts.txt=https://www.habbo.com/gamedata/external_flash_texts/f75fa63c1180291391870105ad6609d665aa5fff
+external.texts.txt=https://www.habbo.com/gamedata/external_flash_texts/80e735a17930942f44ca338399a5b753a4a73ec8
 external.figurepartlist.txt=https://www.habbo.com/gamedata/figuredata/6f6b0272958b2d7ed0870961e05791e2500e9da9
-productdata.load.url=https://www.habbo.com/gamedata/productdata/54dcfe3a5c98a8bb93e103ab872ca8334a644f3a
-furnidata.load.url=https://www.habbo.com/gamedata/furnidata_xml/cf7ff70eafd3dcce3e6ea9de3514bb354f3d8060
-external.override.texts.txt=https://www.habbo.com/gamedata/override/external_flash_override_texts/f75fa63c1180291391870105ad6609d665aa5fff
+productdata.load.url=https://www.habbo.com/gamedata/productdata/3193bc2d075a1408e0ec79adc33db5c20ceab0c7
+furnidata.load.url=https://www.habbo.com/gamedata/furnidata_xml/6b4a3523665f97c61ced11715652d3668c98d8b7
+external.override.texts.txt=https://www.habbo.com/gamedata/override/external_flash_override_texts/80e735a17930942f44ca338399a5b753a4a73ec8
